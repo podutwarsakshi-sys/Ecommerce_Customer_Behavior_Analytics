@@ -25,3 +25,10 @@ An end-to-end e-commerce data analytics project using Python, SQL, and Power BI 
 - **Payment Analysis:** Credit cards were the most commonly used payment method.
 - **Delivery Performance:** Approximately 89.15% of orders were delivered on time.
 - **Customer Satisfaction:** The average customer review rating was 4.09 out of 5.
+
+  ## Project Files
+
+- `Python_Analysis_Results.zip` – Python analysis results.
+- `sql.sql` – SQL queries used for business analysis.
+- `Ecommerce_Customer_Behavior_Analytics.pdf` – Project dashboard report.
+- Dashboard PNG files – Screenshots of all four Power BI dashboards.
