@@ -16,3 +16,12 @@ An end-to-end e-commerce data analytics project using Python, SQL, and Power BI 
 
 ### 4. Sales & Delivery Performance
 ![Sales & Delivery Performance](Sales%20%26%20Delivery%20performance.png)
+
+## Key Business Insights
+
+- **Sales Performance:** Total product revenue was approximately R$13.59 million, with an average order value of R$136.68.
+- **Customer Behavior:** The dataset contains 96,096 unique customers. Most customers made only one purchase.
+- **Top Product Categories:** Health & Beauty, Watches & Gifts, and Bed Bath & Table were among the highest revenue-generating categories.
+- **Payment Analysis:** Credit cards were the most commonly used payment method.
+- **Delivery Performance:** Approximately 89.15% of orders were delivered on time.
+- **Customer Satisfaction:** The average customer review rating was 4.09 out of 5.
