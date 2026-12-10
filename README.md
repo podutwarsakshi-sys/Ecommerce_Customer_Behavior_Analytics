@@ -38,3 +38,14 @@ An end-to-end e-commerce data analytics project using Python, SQL, and Power BI 
 [View Business Insights and Recommendations](https://drive.google.com/drive/folders/1ZTwEkuFAI76X0VzdLrGcpYR_zjn5ngYW?usp=sharing)
 
 [View Business Insights PDF](E-Commerce%20Business%20Insights%20and%20Recommendation.pdf)
+
+## Dataset
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist.
+
+**Dataset Source:** [Kaggle – Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset contains information about customers, orders, products, payments, reviews, sellers, and deliveries.
+
+**Note:** Raw and cleaned datasets are maintained separately in Google Drive.
+
