@@ -32,3 +32,7 @@ An end-to-end e-commerce data analytics project using Python, SQL, and Power BI 
 - `sql.sql` – SQL queries used for business analysis.
 - `Ecommerce_Customer_Behavior_Analytics.pdf` – Project dashboard report.
 - Dashboard PNG files – Screenshots of all four Power BI dashboards.
+
+  ## Business Insights and Recommendations
+
+[View Business Insights and Recommendations](https://drive.google.com/drive/folders/1ZTwEkuFAI76X0VzdLrGcpYR_zjn5ngYW?usp=sharing)
