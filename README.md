@@ -36,3 +36,5 @@ An end-to-end e-commerce data analytics project using Python, SQL, and Power BI 
   ## Business Insights and Recommendations
 
 [View Business Insights and Recommendations](https://drive.google.com/drive/folders/1ZTwEkuFAI76X0VzdLrGcpYR_zjn5ngYW?usp=sharing)
+
+[View Business Insights PDF](E-Commerce%20Business%20Insights%20and%20Recommendation.pdf)
